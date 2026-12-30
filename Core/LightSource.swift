@@ -1,3 +1,8 @@
+// Copyright (c) 2026 tbaur
+//
+// Licensed under the Apache License, Version 2.0
+// See LICENSE file for full license text
+
 /// Where the lights come from. The app uses HomeKit. The tests and the demo use stand-ins, so they need no home.
 @MainActor
 protocol LightSource: AnyObject {

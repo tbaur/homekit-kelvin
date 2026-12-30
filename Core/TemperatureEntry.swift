@@ -1,3 +1,8 @@
+// Copyright (c) 2026 tbaur
+//
+// Licensed under the Apache License, Version 2.0
+// See LICENSE file for full license text
+
 import Foundation
 
 /// The color temperature that the user typed, in the unit they typed it in.

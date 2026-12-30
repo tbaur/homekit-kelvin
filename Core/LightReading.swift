@@ -1,3 +1,8 @@
+// Copyright (c) 2026 tbaur
+//
+// Licensed under the Apache License, Version 2.0
+// See LICENSE file for full license text
+
 /// What a light says it is set to. A value is nil when the light doesn't have that setting, or it couldn't be read.
 struct LightReading: Equatable, Sendable {
     var isOn: Bool?
