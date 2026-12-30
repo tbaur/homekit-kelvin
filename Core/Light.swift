@@ -1,3 +1,8 @@
+// Copyright (c) 2026 tbaur
+//
+// Licensed under the Apache License, Version 2.0
+// See LICENSE file for full license text
+
 import Foundation
 
 /// A setting that a light can have, in the order that the app reads and shows them.

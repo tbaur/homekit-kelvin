@@ -1,3 +1,8 @@
+// Copyright (c) 2026 tbaur
+//
+// Licensed under the Apache License, Version 2.0
+// See LICENSE file for full license text
+
 import HomeKit
 
 /// Finds the lights in Apple Home, and finds them again when the home changes.
