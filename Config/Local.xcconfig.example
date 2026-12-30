@@ -1,0 +1,7 @@
+// Copy this file to Local.xcconfig, which git ignores, and fill in both values.
+
+// Xcode > Settings > Accounts shows your teams. The ID is 10 letters and digits.
+DEVELOPMENT_TEAM =
+
+// Any ID that nobody else has registered with Apple.
+PRODUCT_BUNDLE_IDENTIFIER = com.example.HomekitKelvin

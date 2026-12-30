@@ -1,0 +1,18 @@
+# Builds
+.build/
+DerivedData/
+
+# Each person's Xcode state
+xcuserdata/
+project.xcworkspace/
+.swiftpm/
+
+# Settings of one Mac, such as the signing team
+Config/Local.xcconfig
+
+# Signing files
+*.cer
+*.mobileprovision
+*.p12
+
+.DS_Store
