@@ -36,7 +36,7 @@ You have to approve them again each time release-please updates the Release PR. 
 
 For all this to work, GitHub needs these settings:
 
-- **Rules for `main`:** require a pull request with 0 approvals, require the `Lint and unit tests` and `Build the app` checks, require linear history, and block force-pushes and deletions.
+- **Rules for `main`:** require a pull request with 0 approvals, require the `Tests passed` check, require linear history, and block force-pushes and deletions. `Tests passed` is green only when `Lint and unit tests` and `Build the app` are. If you add a job to `ci.yml` that has to pass, add it to the `needs` of `tests-passed` too.
 - **Merging:** squash merges only, with the pull request title as the commit subject and an empty body. Delete head branches after a merge.
 - **Actions > General > Workflow permissions:** choose **Read repository contents and packages permissions**, and turn on **Allow GitHub Actions to create and approve pull requests**. Without the second one, release-please can't open the Release PR.
 - **Actions > General > Actions permissions:** if you only allow selected actions, add `googleapis/release-please-action@*`. Without it, the Release workflow won't start.
